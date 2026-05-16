@@ -1,0 +1,2 @@
+const SUPABASE_URL      = 'https://xhhcbgehabisdyeakagi.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InhoaGNiZ2VoYWJpc2R5ZWFrYWdpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg5NDIxMzgsImV4cCI6MjA5NDUxODEzOH0.u21OSS2UKhCG3T_rGJdAmyzofvHfIK0Jqv3vSef8u9Q';
